@@ -1,0 +1,6 @@
+{
+  "name": "Paytm SettleCredit AI",
+  "description": "Sales-linked working capital and direct-to-supplier UPI credit prototype for Indian merchants with Slow-Day Shield and QR-Bypass protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
